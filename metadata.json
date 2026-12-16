@@ -1,0 +1,8 @@
+{
+  "name": "Remix SUMYA AUTO ACCEPT",
+  "description": "Dark-neon mobile-first ride screening dashboard for Uber, Ola, and Rapido with fare-per-km math, daily earnings goal tracking, a local test alert simulator, and an Android Studio starter project exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
